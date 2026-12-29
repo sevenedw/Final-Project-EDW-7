@@ -20,7 +20,7 @@
 
 ---
 
-## 🩷 About Us
+## About Us
 
 We are five seventh-semester Statistics students at Institut Teknologi Sepuluh Nopember (ITS), passionate about data analytics, statistical modeling, and data-driven problem-solving.
 
@@ -28,7 +28,7 @@ We enjoy exploring data, discovering meaningful patterns, and transforming compl
 
 ---
 
-## 🩷 Our Team
+## Our Team
 
 | Name | Student ID |
 |---|:---:|
@@ -42,7 +42,7 @@ We enjoy exploring data, discovering meaningful patterns, and transforming compl
 
 ---
 
-## 🩵 Data Analysis & Implementation
+## Data Analysis & Implementation
 
 *This section presents the data analysis process, coding implementation, and project findings.*
 
@@ -55,5 +55,5 @@ We enjoy exploring data, discovering meaningful patterns, and transforming compl
 </p>
 
 <p align="center">
-  💗 Institut Teknologi Sepuluh Nopember 🩵
+  Institut Teknologi Sepuluh Nopember
 </p>
