@@ -51,7 +51,7 @@ We enjoy exploring data, discovering meaningful patterns, and transforming compl
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,26&height=120&section=footer&text=Made%20by%20Group%207&fontSize=24&fontColor=ffffff&animation=twinkling" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=FFB6D9&height=120&section=footer&text=Made%20by%20Group%207&fontSize=24&fontColor=ffffff&animation=twinkling" width="100%" />
 </p>
 
 <p align="center">
