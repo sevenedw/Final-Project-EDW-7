@@ -1,4 +1,4 @@
-# 🎀 FINAL PROJECT | TIME SERIES ECONOMETRICS 🩵
+# 🎀 FINAL PROJECT | TIME SERIES ECONOMETRICS
 
 <p align="center">
   <img src="./Profile/kelompok7.png" alt="Group 7 Profile" width="100%">
@@ -16,7 +16,7 @@
 
 ---
 
-## 🩷 Our Team
+## Our Team
 
 | Name | Student ID |
 |---|:---:|
@@ -39,7 +39,7 @@
 ---
 
 <p align="center">
-  Made with 💗 and 🩵 by Group 7
+  Made by Group 7
   <br>
   Institut Teknologi Sepuluh Nopember
 </p>
