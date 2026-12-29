@@ -1,7 +1,7 @@
-# 🎀 FINAL PROJECT | TIME SERIES ECONOMETRICS
+# FINAL PROJECT | TIME SERIES ECONOMETRICS
 
 <p align="center">
-  <img src="./Profile/kelompok7.png" alt="Group 7 Profile" width="100%">
+  <img src="./Profile/kelompok7.png" alt="Group 7 Profile" width="60%">
 </p>
 
 <p align="center">
