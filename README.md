@@ -694,11 +694,7 @@ The hybrid models include TF + SVR and TF + XGBoost.
 The C3 approach combines forecasts produced by the Transfer Function model and standalone machine learning models.
 
 $$
-\hat{Y}_{C3,t+h}
-=
-w\hat{Y}_{TF,t+h}
-+
-(1-w)\hat{Y}_{ML,t+h}
+\hat{Y}_{C3,t+h} = w \cdot \hat{Y}_{TF,t+h} + (1-w) \cdot \hat{Y}_{ML,t+h}
 $$
 
 The weight `w` is selected using the validation period. An equal-weight combination is also examined as a benchmark.
