@@ -22,7 +22,7 @@
 
 ## About Us
 
-We are five seventh-semester Statistics students at Institut Teknologi Sepuluh Nopember (ITS), passionate about data analytics, statistical modeling, and data-driven problem-solving.
+We are five seventh semester Statistics students at Institut Teknologi Sepuluh Nopember (ITS), passionate about data analytics, statistical modeling, and data-driven problem-solving.
 
 We enjoy exploring data, discovering meaningful patterns, and also transforming complex information into valuable insights.
 
